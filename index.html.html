@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Elegance</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Georgia, serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f8f4e9 0%, #fffdf5 100%);
+            color: #2c2c2c;
+            line-height: 1.6;
+        }
+
+        header {
+            background: rgba(44, 44, 44, 0.95);
+            padding: 1.5rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            color: #d4af37;
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: #f8f4e9;
+            text-decoration: none;
+            margin-left: 2.5rem;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #d4af37;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 8rem 5% 4rem;
+            background: linear-gradient(rgba(44,44,44,0.55), rgba(44,44,44,0.55)), 
+                        url('https://images.https://i.pinimg.com/736x/ea/f8/a9/eaf8a947e49e0a4dd01c6adebfa61942.jpg.com/photo-1558618666-fcd25c85f82e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1473&q=80') center/cover no-repeat;
+            color: #fffdf5;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: 4px;
+            color: #d4af37;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .btn {
+            padding: 1rem 3rem;
+            background: transparent;
+            border: 2px solid #d4af37;
+            color: #d4af37;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #d4af37;
+            color: #2c2c2c;
+        }
+
+        .features {
+            padding: 5rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .feature-card {
+            background: #fff;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+            transition: transform 0.3s ease;
+            border-left: 4px solid #9c88ff;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .feature-card h3 {
+            color: #d4af37;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        footer {
+            background: #2c2c2c;
+            color: #f8f4e9;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.95rem;
+        }
+
+        footer span {
+            color: #d4af37;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.5rem; }
+            .hero p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">LUMINA</a>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Gallery</a>
+                <a href="#">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>LUMINA ELEGANCE</h1>
+        <p>Where timeless design meets modern simplicity. Crafted with intention, elegance in every detail.</p>
+        <a href="#" class="btn">EXPLORE</a>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>Minimalist Design</h3>
+            <p>Clean lines and thoughtful spacing create a calm, sophisticated visual experience that never goes out of style.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Curated Palette</h3>
+            <p>Warm neutrals with soft gold and lavender accents — professional, luxurious, and perfectly balanced.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Fully Responsive</h3>
+            <p>Beautiful on every screen — from mobile phones to large desktop displays, always polished.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 <span>Lumina Elegance</span> | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
